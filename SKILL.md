@@ -220,7 +220,12 @@ where it is made, how it is finished — not from the brand name or the price.
 ## 7. Present the result
 
 Leave a tab open for each pick and close the rejects, so their browser holds the
-shortlist and nothing else. In chat, lead with the call, then one table:
+shortlist and nothing else. Put the tabs in the same order as the ranking, best first:
+people read a tab strip left to right, and a strip in the order the pages happened to be
+checked hides the best pick in the middle. Finish the ranking before opening the pick
+tabs; if the browser tool cannot move a tab, close the ones you opened and reopen them
+in order. Leave tabs you did not open where they are. In chat, lead with the call, then
+one table:
 
 | Pick | Why it works on them | Size and fit risk | Cloth and make | Price | Returns | Stock checked | The catch |
 |---|---|---|---|---|---|---|---|
@@ -290,6 +295,8 @@ for recording changes or committing them, follow those.
   was selected; then the page said it could only be made to order, at a higher price
   and weeks of delivery, outside the return policy. A size appearing in the selector is
   not stock. Select it and read the notice, the price and the delivery estimate.
+- **Tabs in the order they were checked.** The table was ranked and the tabs were not,
+  so the first tab was a middling pick. Open them best first.
 - **Only the safest colours offered.** A shortlist in two dark neutrals for someone
   whose palette held six colours. Show range across what suits them, and curate the
   shade when they name a colour.
