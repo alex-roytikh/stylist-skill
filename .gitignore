@@ -1,0 +1,8 @@
+# Personal data never belongs in this repository. Keep your files in your own project
+# or in ~/.stylist/. These rules are a safety net in case they land here by mistake.
+/fit-profile.md
+/retailers.md
+/shopping-log.md
+/data/
+*.private.md
+.DS_Store
