@@ -51,7 +51,8 @@ and mark who it came from: stated by you, read from a page, or estimated by an a
 - Silhouette and cut:
 - Cloth and fibre:
 - Shoes:
-- Colour and palette:
+- Colour and palette (colours that work on you, colours to avoid; if no colour analysis
+  has been done, your skin, hair and eye colouring so a provisional palette can be read):
 - Branding and logos:
 - Returns rule (default: returnable retailers only):
 - Anything you will not wear:

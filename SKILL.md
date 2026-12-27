@@ -103,6 +103,26 @@ and weight, colour family, heel or sole, price band, their size. Split it into *
 (colour shade, maker, small details). The split is what makes a good substitute possible
 later.
 
+**Colour is part of the spec.** A piece in the right cut and the wrong colour for the
+person comes back as surely as one that does not fit, so colour is chosen for them, not
+left to whatever the shop shows first.
+
+- When the request leaves colour open, choose from the colours the fit profile says work
+  on them, and show some range across that palette instead of repeating its two safest
+  neutrals.
+- When they ask for a particular colour, keep the colour and choose the shade. Almost
+  every colour has a version that suits a given person: an off-white instead of an
+  optical white, a warm charcoal instead of a pale grey, a deep muted blue instead of an
+  icy one. The colour they named is a must; the shade is where the judgement goes. If
+  the exact shade they asked for is the one that works against them, say so once and
+  show the nearest shade that does not.
+- If the fit profile records no palette, work from what it does record — skin, hair and
+  eye colouring, and colours they already wear well — say the read is provisional, and
+  record it as an inference, not a finding.
+- The rule is strictest next to the face (shirts, knitwear, scarves, jackets) and loosest
+  below the waist, where a colour mostly has to work with the rest of what they wear.
+- Judge the colour from the photos, not from its name.
+
 Search in this order, because each step is cheaper and better grounded than the next:
 
 1. Makers the retailer ledger already rates well, on their own sites.
@@ -143,9 +163,10 @@ category. The six things that have to be true before a product is presented:
    give the pick a fit-risk rating of low, medium or high (`references/body-fit.md`).
 3. **Made of what it claims.** Fibre composition and, where published, cloth weight and
    mill. Construction details that signal quality for that category.
-4. **In stock in their size and the colour shown.** Select the size on the page. A
-   greyed size, "notify me" or "unavailable" means it is not a candidate — go to
-   section 5.
+4. **In stock in their size and the colour shown.** Select the size on the page, then
+   read what changes: the notice, the price and the delivery estimate. A greyed size,
+   "notify me" or "unavailable" means it is not a candidate, and so does a size that can
+   only be made to order — go to section 5.
 5. **Returnable, this item.** The retailer passed the returns gate, and this item is not
    excluded: not final sale, not made to order or made to measure, not personalised. An
    item that cannot go back does not get a tab or a link.
@@ -265,6 +286,13 @@ for recording changes or committing them, follow those.
   photos for each pick.
 - **Sold out in their size.** A whole style unavailable in the one size that matters, on
   every colour. Select the size before recommending.
+- **A size in the list that is not on the shelf.** The size looked available until it
+  was selected; then the page said it could only be made to order, at a higher price
+  and weeks of delivery, outside the return policy. A size appearing in the selector is
+  not stock. Select it and read the notice, the price and the delivery estimate.
+- **Only the safest colours offered.** A shortlist in two dark neutrals for someone
+  whose palette held six colours. Show range across what suits them, and curate the
+  shade when they name a colour.
 - **Blends hiding under a headline.** "Wool" that is half polyester. Read the
   composition line.
 - **A page that contradicts itself.** The spec says one thing and the description

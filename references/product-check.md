@@ -45,8 +45,10 @@ for detail.
   sheen, or drape that looks slippery, is a prompt to read the composition line twice.
   Open weaves such as hopsack, fresco and piqué show as texture in a close-up.
 - **Colour.** Compare the shots with each other. Studio and outdoor photos of the same
-  piece often disagree, and a colour name tells you nothing. Describe the colour by what
-  it looks like and note when the shots conflict.
+  piece often disagree, a swatch can disagree with both, and a colour name tells you
+  nothing. Describe the colour by what it looks like, note when the shots conflict, and
+  judge what you see against the palette in their fit profile: a "light brown" that
+  photographs as a pale grey is a pale grey.
 - **Finish.** Buttons, stitching density at seams and buttonholes, pattern matching
   across seams, how the collar or the lapel rolls.
 
@@ -137,6 +139,14 @@ anecdote with the source.
 - Select their size and the colour being recommended on the page and read what the
   selector says. Greyed out, struck through, "notify me", "unavailable", "coming soon"
   and "sold out" all mean no.
+- After selecting, read everything that changed. Some shops keep every size in the
+  selector and mark the ones that are sold out, waitlisted or available only made to
+  order with a small icon and a notice, and the price and delivery time change with it.
+  A made-to-order size is a different product: dearer, slower, and often outside the
+  return policy.
+- A page-wide text search is a poor stock test. Legends such as "this size is only
+  available made to order" sit in the page for every size; look at the selected size
+  itself, the price, the delivery line and whether the add-to-bag button is live.
 - A size can be in stock in one colour and gone in the next. Check the exact
   combination being presented.
 - Note "low stock" or "last one", since a tab opened tomorrow may be dead.

@@ -73,5 +73,6 @@ discovery there is.
 
 - **Fit.** A reference shows a shape on another body. Measurements decide the size.
 - **Colour on them.** Their palette is its own question; the fit profile says whether a
-  colour analysis has been done and what it found.
+  colour analysis has been done and what it found. A reference's colour is translated
+  into the shade of it that suits them, not copied.
 - **Quality.** A photograph cannot show how a piece is made. The page check does that.
