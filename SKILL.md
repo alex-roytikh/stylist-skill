@@ -173,6 +173,10 @@ category. The six things that have to be true before a product is presented:
 6. **Priced.** The price for their size and colour today, sale or not, with shipping,
    duties, the return window and who pays the return postage.
 
+Cloth is checked with the same weight as size, and at the same moment. A product whose
+composition line has not been read is not a pick yet, however good its headline sounds:
+keep reading, or name it under Not checked without a tab.
+
 If no browser tool is available, fetch the pages another way and say plainly that the
 photos were not looked at. Do not present a page that could not be opened as checked.
 
@@ -207,6 +211,14 @@ Quality is judged from evidence on the page — fibre, cloth weight and mill, co
 where it is made, how it is finished — not from the brand name or the price.
 `references/product-check.md` lists what to look for in each category.
 
+Judge it while curating, and say the verdict in the first answer. A list of fibre, weight
+and mill is evidence, not an answer; the user should never have to ask afterwards whether
+the materials are any good. For each pick, say whether the cloth is good, ordinary or
+unknown for the price, and whether it suits their climate, and let that move the ranking.
+A cloth whose weight or make the page does not publish is unknown, and unknown ranks
+below documented. When a judgement rests on a maker's or mill's reputation and not on the
+page, say that it does.
+
 - Present picks across their range when the range allows it: a **value** pick, a
   **core** pick and an **investment** pick, each saying what the extra money buys.
   Sometimes the honest answer is that it buys nothing they would notice.
@@ -238,6 +250,8 @@ one table:
 - **Size and fit risk** gives the size, whether it is confirmed, estimated from a garment
   chart or a guess, the low, medium or high rating, and the measurement to check first
   when it arrives.
+- **Cloth and make** opens with the verdict (good, ordinary or unknown for the price;
+  right or wrong for their climate) and then gives the evidence for it.
 - **Returns** gives the window, what it runs from, and who pays postage.
 - **The catch** is never empty. Every piece has one: a lower rise than asked for, a
   14-day return window, a cloth at the heavy end for summer.
@@ -295,6 +309,10 @@ for recording changes or committing them, follow those.
   was selected; then the page said it could only be made to order, at a higher price
   and weeks of delivery, outside the return policy. A size appearing in the selector is
   not stock. Select it and read the notice, the price and the delivery estimate.
+- **Specs listed, quality not judged.** Every row gave the fibre and the weight, and the
+  user still had to ask whether the materials were good. One pick had been ranked high
+  with no published cloth weight, and another presented before its composition line was
+  read. State the verdict, rank on it, and do not present what has not been read.
 - **Tabs in the order they were checked.** The table was ranked and the tabs were not,
   so the first tab was a middling pick. Open them best first.
 - **Only the safest colours offered.** A shortlist in two dark neutrals for someone
